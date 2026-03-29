@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="./src/output.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Blog preview card</title>
+
+</head>
+<body class="bg-primary">
+  <section class="grid grid-rows-[100vh] justify-center items-center">
+    <div class="max-w-[380px] bg-white p-6 rounded-2xl flex flex-col gap-4 shadow-primary cursor-pointer transition-all duration-500 hover:shadow-2xl">
+      <figure>
+        <img src="./assets/images/illustration-article.svg" class="w-full rounded-2xl" alt="card_image">
+      </figure>
+      <div class="flex flex-col gap-4">
+        <div class="flex flex-col gap-3">
+          <p class="bg-primary px-3 py-2 w-fit rounded-md font-bold">Learning</p>
+          <p class="font-semibold text-[15px]">Published 21 Dec 2023</p>
+        </div>
+        <h1 class="text-2xl font-extrabold">HTML & CSS foundations</h1>
+        <p class="font-light text-gray-500">
+          These languages are the backbone of every website, degining structure, content and presentation
+        </p>
+      </div>
+      <div class="flex gap-3 items-center">
+        <img src="./assets/images/image-avatar.webp" class="w-9 h-9" alt="avatar_img">
+        <span class="font-bold">Greg Hooper</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
